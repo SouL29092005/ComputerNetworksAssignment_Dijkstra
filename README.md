@@ -3,8 +3,8 @@
 **Course:** Computer Networks / Network Algorithms  
 **Topic:** Shortest Path Routing with Density Factor Analysis & Dijkstra's Algorithm  
 **Platform:** MATLAB (R2016a through R2026b+) & Python  
-**Student Name:** [Your Name / Roll No.]  
-**Academic Term:** Fall 2026  
+**Student Name:** Souvik Layek
+**Academic Term:** Monsoon 2026-2027  
 
 ---
 
