@@ -61,8 +61,9 @@ function fig = visualize_network_path(adj_matrix, shortest_path, source_node, ta
             total_cost = total_cost + adj_matrix(shortest_path(k), shortest_path(k + 1));
         end
 
-        path_str = sprintf('%d \\rightarrow ', shortest_path);
-        path_str = path_str(1:end-14); % Strip trailing arrow
+        % Format shortest path string cleanly without manual string slicing
+        path_cells = strtrim(cellstr(num2str(shortest_path(:))));
+        path_str = strjoin(path_cells, ' \\rightarrow ');
         sub_text = sprintf('Shortest Path: %s  |  Total Cost = %d', path_str, total_cost);
     else
         sub_text = 'No path available between specified vertices';

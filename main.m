@@ -30,23 +30,31 @@ target_node = 10;           % Destination node for shortest path
 min_weight = 2;             % Minimum random link weight
 max_weight = 18;            % Maximum random link weight
 
-% Interactive Density Factor input
+% Interactive Density Factor input (with fallback for automated batch runs)
 default_DF = 1.5;
-user_df = input(sprintf('Enter Density Factor DF (1.0, 1.5, 2.0) [Default = %.1f]: ', default_DF));
-if isempty(user_df)
+try
+    user_df = input(sprintf('Enter Density Factor DF (1.0, 1.5, 2.0) [Default = %.1f]: ', default_DF));
+    if isempty(user_df)
+        DF = default_DF;
+    else
+        DF = user_df;
+    end
+catch
     DF = default_DF;
-else
-    DF = user_df;
 end
 
 % Generation mode:
 % 'canonical' ensures exact match with the analytical dry-run table in the report.
 % 'random' generates a brand new randomized network each time.
-user_mode = input('Select generation mode (1 = Canonical Benchmark, 2 = Dynamic Random) [Default = 1]: ');
-if isempty(user_mode) || user_mode == 1
+try
+    user_mode = input('Select generation mode (1 = Canonical Benchmark, 2 = Dynamic Random) [Default = 1]: ');
+    if isempty(user_mode) || user_mode == 1
+        mode = 'canonical';
+    else
+        mode = 'random';
+    end
+catch
     mode = 'canonical';
-else
-    mode = 'random';
 end
 
 l = round((n - 1) * DF);

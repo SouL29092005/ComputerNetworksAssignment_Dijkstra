@@ -3,7 +3,8 @@
 **Course:** Computer Networks / Network Algorithms  
 **Topic:** Shortest Path Routing with Density Factor Analysis & Dijkstra's Algorithm  
 **Platform:** MATLAB (R2016a through R2026b+) & Python  
-**Student Name:** Souvik Layek
+**Student Name:** Souvik Layek(24JE0858)
+
 **Academic Term:** Monsoon 2026-2027  
 
 ---
@@ -227,5 +228,4 @@ To reconstruct the shortest path from Source ($1$) to Destination ($10$), backtr
 | [`create_dense_network.m`](create_dense_network.m) | Generates connected $n$-node graph, ensuring an MST backbone for $DF = 1.0$ and densifying by adding $l - (n - 1)$ links. |
 | [`dijkstra_shortest_path.m`](dijkstra_shortest_path.m) | Independent implementation of Dijkstra's algorithm returning distance array, parent pointers, and iteration log. |
 | [`visualize_network_path.m`](visualize_network_path.m) | Circular layout visualization rendering node IDs, link weights, and color-coded shortest path route. |
-| [`main.m`](main.m) | Driver script executing user input, graph generation, Dijkstra routing, console reporting, and multi-panel plotting. |
-| [`generate_network_diagrams.py`](generate_network_diagrams.py) | Python diagram script reproducing and verifying network calculations and visual renders. |
+| [`main.m`](main.m) | Driver script executing user input, graph generation, Dijkstra routing, console reporting, and multi-panel plotting. ||
